@@ -1,0 +1,25 @@
+{
+  "name": "notebooklm_auto",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "auth": "npx playwright test --project=auth-setup --headed",
+    "start": "npx playwright test --project=notebooklm --headed",
+    "scan": "npx playwright test --project=notebooklm --headed --grep @scan",
+    "generate": "npx playwright test --project=notebooklm --headed --grep \"@generate$\"",
+    "generate_hindi": "npx playwright test --project=notebooklm --headed --grep @generate_hindi",
+    "start:debug": "PWDEBUG=1 npx playwright test --project=notebooklm --headed",
+    "test": "npx playwright test --project=notebooklm"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@playwright/test": "^1.59.1",
+    "dotenv": "^17.4.1",
+    "playwright": "^1.59.1",
+    "xlsx": "^0.18.5"
+  }
+}
